@@ -121,6 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "como-mudarse-solo-buenos-aires",
     "mudanzas-urgentes-buenos-aires",
     "cuando-es-mejor-mudarse-buenos-aires",
+    "mudanzas-fin-de-ano-buenos-aires",
   ];
 
   return [
