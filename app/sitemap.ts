@@ -122,6 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "mudanzas-urgentes-buenos-aires",
     "cuando-es-mejor-mudarse-buenos-aires",
     "mudanzas-fin-de-ano-buenos-aires",
+    "mudanza-monoambiente-buenos-aires",
   ];
 
   return [
