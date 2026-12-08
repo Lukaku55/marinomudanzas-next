@@ -123,6 +123,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "cuando-es-mejor-mudarse-buenos-aires",
     "mudanzas-fin-de-ano-buenos-aires",
     "mudanza-monoambiente-buenos-aires",
+    "cuanto-tarda-una-mudanza-buenos-aires",
   ];
 
   return [

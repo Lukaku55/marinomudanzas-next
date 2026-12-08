@@ -145,6 +145,7 @@ const articles = [
   {slug:'cuando-es-mejor-mudarse-buenos-aires',title:"¿Cuándo es Mejor Mudarse en Buenos Aires?",excerpt:"Análisis de los mejores días, semanas y meses para mudarse en Buenos Aires. Cómo evitar el caos de fin de mes y qué temporadas tienen precios más bajos.",date:'2026-11-16'},
   {slug:'mudanzas-fin-de-ano-buenos-aires',title:"Mudanzas en Diciembre y Fin de Año en Buenos Aires",excerpt:"Todo lo que necesitás saber para mudarte en diciembre o enero en Buenos Aires. Temporada alta, calor extremo y cómo reservar con anticipación.",date:'2026-11-23'},
   {slug:'mudanza-monoambiente-buenos-aires',title:"Mudanza de Monoambiente en Buenos Aires: Precios y Guía 2026",excerpt:"¿Cuánto cuesta la mudanza de un monoambiente en Buenos Aires? El traslado más pequeño, qué entra en un utilitario y cómo organizarte en pocas horas.",date:'2026-12-01'},
+  {slug:'cuanto-tarda-una-mudanza-buenos-aires',title:"¿Cuánto Tarda una Mudanza en Buenos Aires?",excerpt:"Tiempos reales por tamaño de vivienda: monoambiente, 2, 3 y 4 ambientes. Factores que aceleran o retrasan la mudanza y cómo estimarlo con precisión.",date:'2026-12-08'},
 ];
 
 const itemListSchema = {
