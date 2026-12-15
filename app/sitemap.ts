@@ -124,6 +124,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "mudanzas-fin-de-ano-buenos-aires",
     "mudanza-monoambiente-buenos-aires",
     "cuanto-tarda-una-mudanza-buenos-aires",
+    "diferencias-flete-y-mudanza-buenos-aires",
   ];
 
   return [

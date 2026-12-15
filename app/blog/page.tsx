@@ -146,6 +146,7 @@ const articles = [
   {slug:'mudanzas-fin-de-ano-buenos-aires',title:"Mudanzas en Diciembre y Fin de Año en Buenos Aires",excerpt:"Todo lo que necesitás saber para mudarte en diciembre o enero en Buenos Aires. Temporada alta, calor extremo y cómo reservar con anticipación.",date:'2026-11-23'},
   {slug:'mudanza-monoambiente-buenos-aires',title:"Mudanza de Monoambiente en Buenos Aires: Precios y Guía 2026",excerpt:"¿Cuánto cuesta la mudanza de un monoambiente en Buenos Aires? El traslado más pequeño, qué entra en un utilitario y cómo organizarte en pocas horas.",date:'2026-12-01'},
   {slug:'cuanto-tarda-una-mudanza-buenos-aires',title:"¿Cuánto Tarda una Mudanza en Buenos Aires?",excerpt:"Tiempos reales por tamaño de vivienda: monoambiente, 2, 3 y 4 ambientes. Factores que aceleran o retrasan la mudanza y cómo estimarlo con precisión.",date:'2026-12-08'},
+  {slug:'diferencias-flete-y-mudanza-buenos-aires',title:"Diferencias entre Flete y Mudanza en Buenos Aires",excerpt:"¿Flete o mudanza completa? Explicamos qué incluye cada servicio, cuándo conviene uno u otro y cómo afecta el precio final.",date:'2026-12-15'},
 ];
 
 const itemListSchema = {
