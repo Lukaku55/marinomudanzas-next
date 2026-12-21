@@ -125,6 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "mudanza-monoambiente-buenos-aires",
     "cuanto-tarda-una-mudanza-buenos-aires",
     "diferencias-flete-y-mudanza-buenos-aires",
+    "mudanzas-en-fin-de-semana-buenos-aires",
   ];
 
   return [
