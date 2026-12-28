@@ -148,6 +148,7 @@ const articles = [
   {slug:'cuanto-tarda-una-mudanza-buenos-aires',title:"¿Cuánto Tarda una Mudanza en Buenos Aires?",excerpt:"Tiempos reales por tamaño de vivienda: monoambiente, 2, 3 y 4 ambientes. Factores que aceleran o retrasan la mudanza y cómo estimarlo con precisión.",date:'2026-12-08'},
   {slug:'diferencias-flete-y-mudanza-buenos-aires',title:"Diferencias entre Flete y Mudanza en Buenos Aires",excerpt:"¿Flete o mudanza completa? Explicamos qué incluye cada servicio, cuándo conviene uno u otro y cómo afecta el precio final.",date:'2026-12-15'},
   {slug:'mudanzas-en-fin-de-semana-buenos-aires',title:"Mudanzas en Fin de Semana en Buenos Aires",excerpt:"Ventajas de mudarse un sábado o domingo en Buenos Aires: menos tráfico, consorcios más flexibles y mayor disponibilidad de fechas.",date:'2026-12-21'},
+  {slug:'mudanzas-con-plantas-buenos-aires',title:"Cómo Transportar Plantas en una Mudanza en Buenos Aires",excerpt:"Guía para mover tus plantas sin que sufran en la mudanza. Cómo embalar macetas, qué plantas aguantan el camión y qué hacer con las más delicadas.",date:'2026-12-28'},
 ];
 
 const itemListSchema = {

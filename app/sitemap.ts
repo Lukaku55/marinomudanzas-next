@@ -126,6 +126,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "cuanto-tarda-una-mudanza-buenos-aires",
     "diferencias-flete-y-mudanza-buenos-aires",
     "mudanzas-en-fin-de-semana-buenos-aires",
+    "mudanzas-con-plantas-buenos-aires",
   ];
 
   return [
